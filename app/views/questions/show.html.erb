@@ -8,7 +8,7 @@
         <%= @question.formatted_created_at%>
     </time>
     <p class="lead my-3">
-    <%= @question.body %>
+    <%= sanitize @question.body %>
     </p>
       <%= link_to 'Show', question_path(@question), class: 'btn btn-primary' %> 
       <%= link_to 'Edit', edit_question_path(@question), class: 'btn btn-secondary' %>
@@ -21,18 +21,5 @@
 <%= render "answers/form"%>
 
 <h1 class="mt-5">Answer</h1>
-<% @answers.each do |answer| %>
-<article class="mb-2">
-    <p>
-    <%= answer.body %>
-    <br>
-    <time>
-        <%= answer.formatted_created_at%>
-    </time> 
-    <br>
-    <%= link_to 'Edit', edit_question_answer_path(@question, answer), class: 'btn btn-secondary btn-sm', form: { class: 'd-inline' } %>
-    <%= button_to 'Destroy', question_answer_path(@question, answer), method: :delete,
-    class: 'btn btn-danger btn-sm', data: { confirm: 'Are you sure?' }, form: { class: 'd-inline' }%>
-    </p>
-</article>
-<% end %>
+<%= render partial: 'answers/answer', collection: @answers,
+ as: :answer, locals: {question: @question} %>

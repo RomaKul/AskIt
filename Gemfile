@@ -19,6 +19,7 @@ gem "jbuilder"
 
 gem "dartsass-rails"
 gem "bootstrap", "~> 5.3.3"
+gem "kaminari", "~> 1.2.2"
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
@@ -52,6 +53,8 @@ group :development, :test do
 
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
+  gem "faker", "~> 3.4", '>= 3.4.2'
+
 end
 
 group :development do
