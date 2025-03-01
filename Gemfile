@@ -19,7 +19,8 @@ gem "jbuilder"
 
 gem "dartsass-rails"
 gem "bootstrap", "~> 5.3.3"
-gem "kaminari", "~> 1.2.2"
+gem "pagy", "~> 9.3"
+gem "bcrypt", "~> 3.1"
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
