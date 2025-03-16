@@ -1,0 +1,15 @@
+uk:
+  en: Англійська
+  uk: Українська
+  activerecord:
+    attributes:
+      question:
+        title: "Заголовок"
+        body: "Текст"
+
+  menu:
+    home: "Головна"
+
+  questions:
+    destroy:
+      success: Питання видалене!    

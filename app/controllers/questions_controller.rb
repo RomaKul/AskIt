@@ -8,7 +8,7 @@ class QuestionsController < ApplicationController
 
   def destroy
     @question.destroy
-    flash[:success] = "Question deleted!"
+    flash[:success] = t(".success")
     redirect_to questions_path
   end
 
@@ -17,7 +17,7 @@ class QuestionsController < ApplicationController
 
   def update
     if @question.update question_params
-      flash[:success] = "Question epdated!"
+      flash[:success] = "Question updated!"
       redirect_to questions_path
     else
       render :edit
