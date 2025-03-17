@@ -9,6 +9,10 @@
     </time>
     <p class="lead my-3">
     <%= sanitize @question.body %>
+    <section>
+        <%= @question.user.gravatar %>
+        <%= @question.user.name_or_email %>
+    </section>    
     </p>
       <%= link_to 'Show', question_path(@question), class: 'btn btn-primary' %> 
       <%= link_to 'Edit', edit_question_path(@question), class: 'btn btn-secondary' %>
