@@ -60,6 +60,7 @@ group :development, :test do
   gem "rubocop", "~> 1.74", require: false
   gem "rubocop-rails", require: false
   gem "rubocop-performance", require: false
+  gem "bullet"
 end
 
 group :development do

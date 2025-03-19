@@ -1,5 +1,6 @@
 class AnswersController < ApplicationController
   include ActionView::RecordIdentifier
+  include QuestionsAnswers
   before_action :set_question!
   before_action :set_answer!, except: :create
 
@@ -22,9 +23,7 @@ class AnswersController < ApplicationController
       flash[:success] = "Answer created!"
       redirect_to question_path(@question)
     else
-      @question = @question.decorate
-      @pagy, @answers = pagy @question.answers.order created_at: :desc
-      render "questions/show"
+      load_question_answers(do_render: true)
     end
   end
 

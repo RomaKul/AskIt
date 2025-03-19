@@ -1,0 +1,20 @@
+<%= tag.article class: 'mb-3 card border-0', id: dom_id(comment) do %>
+    <div class="row g-0">
+        <div class="col-sm-auto text-sm-center align-self-center">
+            <%= comment.user.gravatar size: 50, css_class: "d-block" %>
+            <%= comment.user.name_or_email %>
+        </div>
+        <div class="col-sm">
+            <div class="card-body">
+                <section class="card-text">
+                    <div class="col-sm-9">
+                        <%= sanitize comment.body %>
+                        <%= button_to t('global.button.delete'),
+                        polymorphic_path([comment.commentable, comment]),
+                        class: "btn btn-danger btn-sm",
+                        method: :delete %>
+                    </div>
+                </section>
+            </div>
+        </div>
+<% end %>

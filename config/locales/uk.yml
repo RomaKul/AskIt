@@ -12,4 +12,16 @@ uk:
 
   questions:
     destroy:
-      success: Питання видалене!    
+      success: Питання видалене!
+    show:
+      comments: Коментарі      
+
+  comments:
+    create:
+      success: Коментар створений!
+    destroy: 
+      success: Коментар успішно видлений
+
+  global:
+    button:
+      submit: Відправити

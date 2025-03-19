@@ -13,3 +13,15 @@ en:
   questions:
     destroy:
       success: Question deleted!
+    show:
+      comments: Comments
+
+  comments:
+    create:
+      success: Comment created!
+    destroy: 
+      success: Comment deleted!    
+  
+  global:
+    button:
+      submit: Submit
