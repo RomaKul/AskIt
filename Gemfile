@@ -18,7 +18,7 @@ gem "stimulus-rails"
 gem "jbuilder"
 
 gem "dartsass-rails"
-gem "bootstrap", "~> 5.3.3"
+gem "bootstrap", "~> 5.3.5"
 gem "pagy", "~> 9.3"
 gem "bcrypt", "~> 3.1"
 gem "draper", "~> 4.0"
