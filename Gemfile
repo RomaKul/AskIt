@@ -57,7 +57,7 @@ group :development, :test do
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
   gem "faker", "~> 3.4", ">= 3.4.2"
-  gem "rubocop", "~> 1.74", require: false
+  gem "rubocop", "~> 1.77", require: false
   gem "rubocop-rails", require: false
   gem "rubocop-performance", require: false
   gem "bullet"
